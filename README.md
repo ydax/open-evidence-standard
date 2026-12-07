@@ -32,3 +32,6 @@ The JSON Schemas are available in the [`schemas`](./schemas) directory.
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
+## Maintainer
+
+Built by [Davis Jones](https://pdavisjones.com) ([P Davis Jones LLC](https://pdavisjones.com/resume) · [Koce](https://koce.com)).
